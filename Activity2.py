@@ -4,4 +4,4 @@ if (sellingprice>costprice) :
     amount= sellingprice-costprice
     print("The total profit amount is: ", amount)
 else:
-    print("No profit!")
+    print("No profit")
